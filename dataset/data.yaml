@@ -1,0 +1,7 @@
+﻿path: D:/work/JVM_Vision_QA/dataset
+train: images/train
+val: images/val
+
+names:
+  0: Empty
+  1: Pill

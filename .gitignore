@@ -1,0 +1,28 @@
+
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+yolo_env/
+labelstudio_env/
+
+# Training outputs
+runs/
+
+# Dataset images and labels
+dataset/images/
+dataset/labels/
+
+# Test images
+test_images/
+
+# Original downloaded dataset
+pill-j8vgy-o5udx-jbna.v2i.yolov8/
+*.zip
+*.json
+
+# Downloaded pretrained model
+yolo26n.pt
+
+yolo_export/
